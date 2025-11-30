@@ -1,0 +1,15 @@
+{
+    "name": "klapaucius4/email-blocklist",
+    "authors": [
+        {
+            "name": "Michał Kowalik",
+            "email": "kontakt@michalkowalik.pl"
+        }
+    ],
+    "require": {},
+    "autoload": {
+        "psr-4": {
+            "EmailBlocklist\\": "src/"
+        }
+    }
+}
